@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameLog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+<section class="view active app-view developer-view" id="developerDashboardView" aria-labelledby="developerTitle">
+        <header class="site-header">
+          <button class="brand nav-action" type="button" data-view="homeView">GameLog</button>
+          <input class="search-input" type="search" placeholder="Search your games..." aria-label="Search your games" />
+          <nav class="header-actions" aria-label="Developer navigation">
+            <button class="link-button nav-action" type="button" data-view="developerAddGameView">Add game</button>
+            <button class="small-primary nav-action" type="button" data-view="homeView">Logout</button>
+          </nav>
+        </header>
+        <section class="workspace-layout">
+          <aside class="workspace-sidebar">
+            <strong>Developer Panel</strong>
+            <button class="side-link active" type="button">My Games</button>
+            <button class="side-link nav-action" type="button" data-view="developerAddGameView">Add New Game</button>
+            <div class="mini-stats">
+              <span>Views <strong>82%</strong></span>
+              <span>Reviews <strong>43</strong></span>
+            </div>
+          </aside>
+          <section class="workspace-main">
+            <div class="section-heading-row">
+              <div>
+                <p class="eyebrow">Developer Dashboard</p>
+                <h1 id="developerTitle">My Games</h1>
+              </div>
+              <button class="primary-button compact nav-action" type="button" data-view="developerAddGameView">Add New Game</button>
+            </div>
+            <div class="data-list" id="developerGames"></div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

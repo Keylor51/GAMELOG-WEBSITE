@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameLog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+<section class="view active app-view developer-view" id="developerAddGameView" aria-labelledby="addGameTitle">
+        <header class="site-header">
+          <button class="brand nav-action" type="button" data-view="developerDashboardView">GameLog</button>
+          <input class="search-input" type="search" placeholder="Search your games..." aria-label="Search your games" />
+          <nav class="header-actions" aria-label="Developer navigation">
+            <button class="link-button nav-action" type="button" data-view="developerDashboardView">Dashboard</button>
+            <button class="small-primary nav-action" type="button" data-view="homeView">Logout</button>
+          </nav>
+        </header>
+        <section class="workspace-layout">
+          <aside class="workspace-sidebar">
+            <strong>Developer Panel</strong>
+            <button class="side-link nav-action" type="button" data-view="developerDashboardView">My Games</button>
+            <button class="side-link active" type="button">Add New Game</button>
+          </aside>
+          <section class="workspace-main narrow-main">
+            <h1 id="addGameTitle">Add New Game</h1>
+            <form class="admin-form" id="addGameForm" novalidate>
+              <label for="newGameTitle">Game title</label>
+              <input id="newGameTitle" type="text" placeholder="Enter game title" />
+              <p class="error-message" id="newGameTitleError"></p>
+              <label for="newGameDescription">Description</label>
+              <textarea id="newGameDescription" placeholder="Add a short description"></textarea>
+              <p class="error-message" id="newGameDescriptionError"></p>
+              <label for="newGameGenre">Genre</label>
+              <input id="newGameGenre" type="text" placeholder="RPG, Action..." />
+              <p class="error-message" id="newGameGenreError"></p>
+              <div class="upload-box">Drag &amp; drop cover image here<br /><span>or browse files</span></div>
+              <button class="primary-button full" id="publishGameButton" type="submit">Publish Game</button>
+              <p class="status-message" id="addGameStatus" role="status"></p>
+            </form>
+          </section>
+        </section>
+      </section>
+    </main>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

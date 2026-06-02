@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameLog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+<section class="view active app-view dashboard-view" id="dashboardView" aria-labelledby="dashboardTitle">
+        <header class="site-header">
+          <button class="brand nav-action" type="button" data-view="homeView">GameLog</button>
+          <input class="search-input search-control" type="search" placeholder="Search games..." aria-label="Search games" />
+          <nav class="header-actions" aria-label="Dashboard navigation">
+            <button class="link-button nav-action" type="button" data-view="profileView">Profile</button>
+            <button class="small-primary nav-action" type="button" data-view="homeView">Logout</button>
+          </nav>
+        </header>
+
+        <section class="dashboard-hero">
+          <div>
+            <p class="eyebrow">Dashboard</p>
+            <h1 id="dashboardTitle">Welcome back, gamer.</h1>
+            <p>Continue tracking your library and recent activity.</p>
+          </div>
+          <button class="primary-button nav-action" type="button" data-view="profileView">View Profile</button>
+        </section>
+
+        <section class="dashboard-grid" aria-label="Dashboard overview">
+          <article class="stat-card">
+            <strong>24</strong>
+            <span>Games logged</span>
+          </article>
+          <article class="stat-card">
+            <strong>18</strong>
+            <span>Reviews</span>
+          </article>
+          <article class="stat-card">
+            <strong>9.2</strong>
+            <span>Average rating</span>
+          </article>
+        </section>
+
+        <section class="games-section">
+          <h2>Recently Played</h2>
+          <div class="games-grid compact-grid" id="dashboardGames"></div>
+        </section>
+      </section>
+    </main>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

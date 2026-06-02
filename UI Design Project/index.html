@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameLog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+<section class="view app-view active" id="homeView" aria-labelledby="homeTitle">
+        <header class="site-header">
+          <button class="brand nav-action" type="button" data-view="homeView">GameLog</button>
+          <label class="search-label" for="gameSearch">Search games...</label>
+          <input class="search-input search-control" id="gameSearch" type="search" placeholder="Search games..." />
+          <nav class="header-actions" aria-label="Account navigation">
+            <button class="link-button nav-action" type="button" data-view="browseView">Browse</button>
+            <button class="link-button nav-action" type="button" data-view="loginView">Login</button>
+            <button class="small-primary nav-action" type="button" data-view="registerView">Register</button>
+          </nav>
+        </header>
+
+        <section class="hero">
+          <h1 id="homeTitle">Discover, Rate &amp; Share Games</h1>
+          <p>Join thousands of gamers. Find your next favorite game.</p>
+          <button class="primary-button" id="exploreButton" type="button">Explore Games</button>
+        </section>
+
+        <section class="games-section" aria-labelledby="topRatedTitle">
+          <h2 id="topRatedTitle">Top Rated Games</h2>
+          <p class="loading-message" id="homeLoading">Loading top rated games...</p>
+          <div class="games-grid" id="gamesGrid"></div>
+          <p class="empty-message" id="emptyGames" hidden>No games found.</p>
+        </section>
+      </section>
+    </main>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

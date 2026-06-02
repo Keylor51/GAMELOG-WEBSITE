@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameLog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main>
+    <section class="view active app-view" id="detailView" aria-labelledby="detailTitle">
+      <header class="site-header">
+        <button class="brand nav-action" type="button" data-view="homeView">GameLog</button>
+        <input class="search-input search-control" type="search" placeholder="Search games..."
+          aria-label="Search games" />
+        <nav class="header-actions" aria-label="Account navigation">
+          <button class="link-button nav-action" type="button" data-view="browseView">Browse</button>
+          <button class="link-button nav-action" type="button" data-view="loginView">Login</button>
+          <button class="small-primary nav-action" type="button" data-view="registerView">Register</button>
+        </nav>
+      </header>
+
+      <section class="detail-layout">
+        <div class="poster-large art witcher">The Witcher<br />Wild Hunt</div>
+        <div class="game-info">
+          <h1 id="detailTitle">The Witcher 3: Wild Hunt</h1>
+          <p class="meta">RPG • CD Projekt Red</p>
+          <p class="rating">★ 9.5 / 10</p>
+          <h2>Game Description</h2>
+          <p class="description">
+            You are Geralt of Rivia, mercenary monster slayer. Before you
+            stands a war-torn, monster-infested continent you can explore at
+            will. Your contract? Tracking down Ciri, the Child of Prophecy, a
+            living weapon that can alter the shape of the world.
+          </p>
+        </div>
+
+        <div class="screenshots" aria-label="Game screenshots">
+          <div class="art landscape">GAMEIMAGE</div>
+          <div class="art portrait">GAMEIMAGE</div>
+          <div class="art tavern">GAMEIMAGE</div>
+        </div>
+
+        <section class="comments" aria-labelledby="commentsTitle">
+          <h2 id="commentsTitle">Comments</h2>
+          <div id="commentsList"></div>
+
+          <form class="comment-form" id="commentForm" novalidate>
+            <h3>Add Comment</h3>
+            <label>Rate</label>
+            <div class="interactive-stars">
+              <input type="radio" id="star5" name="commentRating" value="5" />
+              <label for="star5">★</label>
+              <input type="radio" id="star4" name="commentRating" value="4" />
+              <label for="star4">★</label>
+              <input type="radio" id="star3" name="commentRating" value="3" />
+              <label for="star3">★</label>
+              <input type="radio" id="star2" name="commentRating" value="2" />
+              <label for="star2">★</label>
+              <input type="radio" id="star1" name="commentRating" value="1" />
+              <label for="star1">★</label>
+            </div>
+            <p class="error-message" id="ratingError"></p>
+
+            <label for="commentText">Comment</label>
+            <textarea id="commentText" name="commentText" placeholder="Write your comment..."></textarea>
+            <p class="error-message" id="commentError"></p>
+
+            <div class="comment-actions">
+              <button class="secondary-button" type="reset">Cancel</button>
+              <button class="primary-button compact" type="submit">Send</button>
+            </div>
+            <p class="status-message" id="commentStatus" role="status"></p>
+          </form>
+        </section>
+      </section>
+    </section>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>

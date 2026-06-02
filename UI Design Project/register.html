@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameLog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+<section class="view active auth-page" id="registerView" aria-labelledby="registerIntroTitle">
+        <div class="intro-panel">
+          <button class="brand-name nav-action" type="button" data-view="homeView">GameLog</button>
+          <div class="intro-copy">
+            <h1 id="registerIntroTitle">
+              Track, rate &amp;<br />
+              discover games<br />
+              <span>you'll love.</span>
+            </h1>
+            <p>
+              Join a community of gamers who log their journey, share reviews,
+              and find what to play next.
+            </p>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <div class="auth-card register-card">
+            <div class="auth-tabs" aria-label="Authentication pages">
+              <button class="tab-button nav-action" type="button" data-view="loginView">Sign in</button>
+              <button class="tab-button active" type="button" data-view="registerView">Register</button>
+            </div>
+
+            <div class="form-heading">
+              <h2>Create Account</h2>
+              <p>Join the GameLog community</p>
+            </div>
+
+            <form class="form-stack" id="registerForm" novalidate>
+              <div class="form-group">
+                <label for="username">Username</label>
+                <input id="username" type="text" placeholder="gamertag123" autocomplete="username" />
+                <p class="error-message"></p>
+              </div>
+              <div class="form-group">
+                <label for="registerEmail">Email address</label>
+                <input id="registerEmail" type="email" placeholder="you@example.com" autocomplete="email" />
+                <p class="error-message"></p>
+              </div>
+              <div class="form-group">
+                <label for="registerPassword">Password</label>
+                <input id="registerPassword" type="password" placeholder="••••••••" autocomplete="new-password" />
+                <p class="error-message"></p>
+              </div>
+
+              <fieldset class="account-type">
+                <legend>Account type</legend>
+                <label>
+                  <input type="radio" name="accountType" value="Gamer" />
+                  <span>Gamer</span>
+                </label>
+                <label>
+                  <input type="radio" name="accountType" value="Developer" />
+                  <span>Developer</span>
+                </label>
+              </fieldset>
+              <p class="error-message" id="accountTypeError"></p>
+
+              <button class="primary-button full" id="registerSubmit" type="submit">Create Account</button>
+              <p class="status-message" id="registerStatus" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

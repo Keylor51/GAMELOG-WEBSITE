@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameLog Admin Logs</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main>
+        <section class="view active app-view admin-view" id="adminLogsView" aria-labelledby="adminLogsTitle">
+            <!-- We leave the header blank since script.js injects .profile-dropdown-container -->
+            <header class="site-header">
+                <button class="brand nav-action" type="button" data-view="homeView">GameLog</button>
+                <input class="search-input" type="search" placeholder="Search system logs..."
+                    aria-label="Search admin logs" />
+                <nav class="header-actions" aria-label="Admin navigation">
+                </nav>
+            </header>
+            <section class="workspace-layout">
+                <aside class="workspace-sidebar admin-sidebar">
+                    <strong>Admin Panel</strong>
+                    <button class="side-link nav-action" type="button" data-view="adminPanelView">Dashboard</button>
+                    <button class="side-link nav-action" type="button" data-view="adminReviewsView">Manage
+                        Reviews</button>
+                    <button class="side-link nav-action" type="button" data-view="adminDevelopersView">Verify
+                        Developers</button>
+                    <button class="side-link active" type="button">Logs</button>
+                    <div class="project-card">Flagged Content<br /><strong>3 pending</strong></div>
+                </aside>
+                <section class="workspace-main">
+                    <h1 id="adminLogsTitle">System Logs</h1>
+                    <div class="review-table">
+                        <article class="activity-row">
+                            <div class="avatar" aria-hidden="true" style="background:#555"></div>
+                            <h3><span style="color:#aaa">system</span></h3>
+                            <p>Database backup completed.</p>
+                            <p>12 Mins Ago</p>
+                            <span class="pill" style="color:var(--color-success)">OK</span>
+                        </article>
+                        <article class="activity-row">
+                            <div class="avatar" aria-hidden="true" style="background:#e85d04"></div>
+                            <h3><a href="#" style="color:var(--color-text)">admin</a></h3>
+                            <p>Force deleted reported review #2394</p>
+                            <p>2 Hours Ago</p>
+                            <span class="pill" style="color:var(--color-error)">Warn</span>
+                        </article>
+                        <article class="activity-row">
+                            <div class="avatar" aria-hidden="true" style="background:#e85d04"></div>
+                            <h3><a href="#" style="color:var(--color-text)">admin</a></h3>
+                            <p>Banned user 'spambot99'</p>
+                            <p>2 Hours Ago</p>
+                            <span class="pill" style="color:var(--color-error)">Warn</span>
+                        </article>
+                    </div>
+                </section>
+            </section>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

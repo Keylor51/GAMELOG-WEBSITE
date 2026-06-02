@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameLog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+<section class="view active app-view" id="searchView" aria-labelledby="searchTitle">
+        <header class="site-header">
+          <button class="brand nav-action" type="button" data-view="homeView">GameLog</button>
+          <input class="search-input search-control" type="search" placeholder="Search games..." aria-label="Search games" />
+          <nav class="header-actions" aria-label="Account navigation">
+            <button class="link-button nav-action" type="button" data-view="loginView">Login</button>
+            <button class="small-primary nav-action" type="button" data-view="registerView">Register</button>
+          </nav>
+        </header>
+
+        <section class="games-section search-results">
+          <h1 id="searchTitle">Search Results</h1>
+          <p class="muted-copy" id="searchSummary">Showing popular games.</p>
+          <div class="games-grid" id="searchGrid"></div>
+        </section>
+      </section>
+    </main>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
